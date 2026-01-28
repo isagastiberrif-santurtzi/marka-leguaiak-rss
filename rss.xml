@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+    <channel>
+        <title>Nire albiste weborria</title>
+        <link>https://isagastiberrif-santurtzi.github.io/marka-lenguaiak-rss/</link>
+        <description>Albiste sinpleak</description>
+        <item>
+            <title>Lehenengo albistea</title>
+            <link>https://isagastiberrif-santurtzi.github.io/marka-lenguaiak-rss/#albiste1</link>
+            <description>Weborria sortu berria</description>
+        </item>
+        <item>
+            <title>Bigarren albistea</title>
+            <link>https://isagastiberrif-santurtzi.github.io/marka-lenguaiak-rss/#albiste2</link>
+            <description>Eguneratu dugu</description>
+        </item>
+    </channel>
+</rss>
